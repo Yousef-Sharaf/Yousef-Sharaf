@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Yousef%20Sharaf&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Yousef%20Sharaf&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Backend%20.NET%20Developer&descSize=18&descAlignY=55&textBg=false" alt="Yousef Sharaf - Backend .NET Developer" width="100%" />
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Yousef-Sharaf">
@@ -6,67 +6,83 @@
   </a>
 </p>
 
-## 📊 GitHub Stats & Trophies
+## 👋 About Me
+
+- 🎓 Final-year **Computer Science** student at **Tanta University** (graduating 2027)
+- 💼 Former **Backend Developer Intern** at **DSQUARES**, working with ASP.NET, EF Core, and SQL
+- 🔭 I build backend systems with **ASP.NET Core**, **EF Core**, and **SignalR**, and use **Angular** on the front-end
+- 🧩 Problem solver: competed in the **ECPC** qualifications and served as a **Co-Coach**
+- 🌱 Currently focusing on databases, testing, and backend fundamentals
+- 🚀 Open to **Software Engineering / Backend internships** and junior roles
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+| :-- | :-- | :-- |
+| [**NotBook**](https://github.com/Yousef-Sharaf/NotBook) | Real-time collaborative Pomodoro platform with synchronized timers, host controls, automatic host failover, and JWT + Google OAuth login. | .NET 10 · Angular · SignalR · EF Core · Docker |
+| [**Onion Commerce**](https://github.com/Yousef-Sharaf/Onion-Commerce) | E-Commerce REST API built with Onion (Clean) Architecture: catalog, cart, checkout and orders, JWT role/policy authorization, and xUnit integration tests. | ASP.NET Core 9 · EF Core 9 · Identity · xUnit |
+| [**Online Tech**](https://github.com/Yousef-Sharaf/E-Commerce--Online-Tech) | Tech-gadgets storefront with server-side rendering, lazy-loaded routes, and Signals + RxJS state management (DEPI project). | Angular 21 · TypeScript · Tailwind CSS · Express |
+
+## 🛠️ Tech Stack
+
+<h3 align="center">Languages</h3>
 <p align="center">
-  <a href="https://github.com/Yousef-Sharaf">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Yousef-Sharaf&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="Yousef-Sharaf's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Yousef-Sharaf&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Yousef-Sharaf's GitHub Streak" width="49%" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" />
+</p>
+
+<h3 align="center">Backend & Databases</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET / ASP.NET Core" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="40" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Yousef-Sharaf&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Yousef Sharaf's GitHub Trophies" />
-</p>
-
-
-## 🛠️ Languages & Tools
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />
-
+  <sub>ASP.NET Core (Web API, MVC) · EF Core · LINQ · ASP.NET Identity · SignalR · xUnit · JWT / OAuth</sub>
 </p>
 
 <h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" />
-
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
-
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
-
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" alt="RxJS" title="RxJS" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="40" />
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" />
+</p>
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Yousef-Sharaf&show_icons=true&cache_seconds=7200&theme=tokyonight&hide_border=true&border_radius=10" alt="Yousef-Sharaf's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Yousef-Sharaf&langs_count=6&layout=compact&cache_seconds=7200&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Yousef-Sharaf&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Yousef-Sharaf's GitHub Streak" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Yousef-Sharaf">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Yousef-Sharaf&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-  </a>
+  <img src="space-shooter.gif" alt="Space shooter game generated from my contribution graph" />
 </p>
 
 ## 🔗 Connect with Me
+
 <p align="center">
-  <a href="www.linkedin.com/in/lyousef-sharafl/">
+  <a href="https://www.linkedin.com/in/lyousef-sharafl/">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;
   <a href="mailto:yousefsharaf99999@gmail.com">
@@ -74,6 +90,4 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=6,11,20,29&section=footer" alt="" width="100%" />
