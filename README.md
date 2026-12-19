@@ -76,7 +76,11 @@
 </p>
 
 <p align="center">
-  <img src="space-shooter.gif" alt="Space shooter game generated from my contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yousef-Sharaf/Yousef-Sharaf/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yousef-Sharaf/Yousef-Sharaf/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Yousef-Sharaf/Yousef-Sharaf/output/github-snake.svg" />
+  </picture>
 </p>
 
 ## 🔗 Connect with Me
